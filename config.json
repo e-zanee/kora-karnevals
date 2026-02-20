@@ -1,0 +1,169 @@
+{
+    "players": [
+        {
+            "id": "Peteris",
+            "number": "Peteris",
+            "picUrl": "bildes/peteris.jpg"
+        },
+        {
+            "id": "Roberts",
+            "number": "Roberts",
+            "picUrl": "bildes/roberts.jpg"
+        },
+        {
+            "id": "Agnese",
+            "number": "Agnese",
+            "picUrl": "bildes/agnese.jpg"
+        },
+        {
+            "id": "Samanta",
+            "number": "Samanta",
+            "picUrl": "bildes/samanta-z.jpg"
+        },
+        {
+            "id": "Dana",
+            "number": "Dana",
+            "picUrl": "bildes/dana.jpg"
+        },
+        {
+            "id": "Elisa",
+            "number": "Elisa",
+            "picUrl": "bildes/elisa.jpg"
+        },
+        {
+            "id": "Eldars",
+            "number": "Eldars",
+            "picUrl": "bildes/eldars.jpg"
+        },
+        {
+            "id": "Anete",
+            "number": "Anete",
+            "picUrl": "bildes/anete.jpg"
+        },
+        {
+            "id": "Emilija",
+            "number": "Emilija",
+            "picUrl": "bildes/emilija.jpg"
+        },
+        {
+            "id": "Kristine",
+            "number": "Kristine",
+            "picUrl": "bildes/kristine.jpg"
+        },
+        {
+            "id": "Katrina",
+            "number": "Katrina",
+            "picUrl": "bildes/katrina.jpg"
+        },
+        {
+            "id": "Afra",
+            "number": "Afra",
+            "picUrl": "bildes/afra.jpg"
+        },
+        {
+            "id": "Agneta",
+            "number": "Agneta",
+            "picUrl": "bildes/agneta.jpg"
+        },
+        {
+            "id": "Ieva",
+            "number": "Ieva",
+            "picUrl": "bildes/ieva.jpg"
+        },
+        {
+            "id": "Austra",
+            "number": "Austra",
+            "picUrl": "bildes/austra.jpg"
+        },
+        {
+            "id": "Mikus",
+            "number": "Mikus",
+            "picUrl": "bildes/mikus.jpg"
+        },
+        {
+            "id": "Elina",
+            "number": "Elina",
+            "picUrl": "bildes/elina.jpg"
+        },
+        {
+            "id": "Viestards",
+            "number": "Viestards",
+            "picUrl": "bildes/viestards.jpg"
+        },
+        {
+            "id": "Kristaps",
+            "number": "Kristaps",
+            "picUrl": "bildes/kristaps.jpg"
+        },
+        {
+            "id": "Matiss",
+            "number": "Matiss",
+            "picUrl": "bildes/matiss.jpg"
+        },
+        {
+            "id": "Martins",
+            "number": "Martins",
+            "picUrl": "bildes/martins.jpg"
+        },
+        {
+            "id": "Rendijs",
+            "number": "Rendijs",
+            "picUrl": "bildes/rendijs.jpg"
+        },
+        {
+            "id": "Janis",
+            "number": "Janis",
+            "picUrl": "bildes/janis.jpg"
+        },
+        {
+            "id": "Kristians",
+            "number": "Kristians",
+            "picUrl": "bildes/kristians.jpg"
+        },
+        {
+            "id": "Kristiana",
+            "number": "Kristiana",
+            "picUrl": "bildes/kristiana.jpg"
+        },
+        {
+            "id": "Magdalena",
+            "number": "Magdalena",
+            "picUrl": "bildes/magdalena.jpg"
+        },
+        {
+            "id": "Karlis",
+            "number": "Karlis",
+            "picUrl": "bildes/karlis.jpg"
+        },
+        {
+            "id": "Sabine",
+            "number": "Sabine",
+            "picUrl": "bildes/sabine.jpg"
+        },
+        {
+            "id": "Valdis",
+            "number": "Valdis",
+            "picUrl": "bildes/valdis.jpg"
+        },
+        {
+            "id": "Ketlina",
+            "number": "Ketlina",
+            "picUrl": "bildes/ketlina.jpg"
+        },
+        {
+            "id": "Patricija",
+            "number": "Patricija",
+            "picUrl": "bildes/patricija.jpg"
+        },
+        {
+            "id": "Ernests",
+            "number": "Ernests",
+            "picUrl": "bildes/ernests.jpg"
+        },
+        {
+            "id": "Emils",
+            "number": "Emils",
+            "picUrl": "bildes/emils.jpg"
+        }
+    ]
+}
